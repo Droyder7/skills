@@ -1,0 +1,12 @@
+[submodule "tstack"]
+	path = tstack
+	url = https://github.com/t3dotgg/tstack.git
+	branch = main
+[submodule "pstack"]
+	path = pstack
+	url = https://github.com/backnotprop/pstack.git
+	branch = main
+[submodule "mattpocock-skills"]
+	path = mattpocock-skills
+	url = https://github.com/mattpocock/skills.git
+	branch = main
